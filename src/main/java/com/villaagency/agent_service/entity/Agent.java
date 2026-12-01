@@ -5,11 +5,11 @@ import jakarta.persistence.*;
 @Entity
 @Table(name = "agents")
 public class Agent {
-    @Id
-    @GeneratedValue(strategy = GenerationType.IDENTITY)
+   @Id
+   @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
-    @Column(nullable = false)
+   @Column(nullable = false)
     private String name;
 
     @Column(nullable = false, unique = true)
